@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-11T15:08:54Z",
-  "generated_at_local": "2026-12-11 23:08:54",
+  "generated_at": "2026-12-12T14:50:00Z",
+  "generated_at_local": "2026-12-12 22:50:00",
   "schedule_local": "每天 08:17（北京时间）",
   "site_url": "https://floudk.github.io/hermes-showcase/",
   "repo": "floudk/hermes-showcase",
-  "run": "https://github.com/floudk/hermes-showcase/actions/runs/48810136098",
+  "run": "https://github.com/floudk/hermes-showcase/actions/runs/48987676024",
   "sources": {
     "claude": {
       "label": "Claude Code",
       "site": "https://code.claude.com/docs",
-      "pages": 223,
+      "pages": 228,
       "page_failures": 0,
       "page_failure_examples": {},
-      "files": 226,
-      "bytes": 23204594,
+      "files": 231,
+      "bytes": 23131571,
       "urls": {
         "index": "https://code.claude.com/docs/llms.txt",
         "full": "https://code.claude.com/docs/llms-full.txt"
       },
       "stale": false,
       "present": true,
-      "fetched_at": "2026-12-11T23:08:46+08:00",
-      "fetched_at_local": "2026-12-11 23:08:46",
+      "fetched_at": "2026-12-12T22:49:47+08:00",
+      "fetched_at_local": "2026-12-12 22:49:47",
       "key": "claude"
     },
     "codex": {
       "label": "OpenAI Codex",
       "site": "https://developers.openai.com/codex",
-      "pages": 203,
+      "pages": 204,
       "page_failures": 0,
       "page_failure_examples": {},
-      "files": 207,
-      "bytes": 9730743,
+      "files": 208,
+      "bytes": 9770056,
       "urls": {
         "index": "https://developers.openai.com/codex/llms.txt",
         "full": "https://developers.openai.com/codex/llms-full.txt",
@@ -39,35 +39,35 @@
       },
       "stale": false,
       "present": true,
-      "fetched_at": "2026-12-11T23:08:48+08:00",
-      "fetched_at_local": "2026-12-11 23:08:48",
+      "fetched_at": "2026-12-12T22:49:49+08:00",
+      "fetched_at_local": "2026-12-12 22:49:49",
       "key": "codex"
     },
     "dsh": {
       "label": "DeepSeek Harness (DSH)",
       "site": "https://github.com/deepseek-ai/deepseek-harness",
-      "pages": 1037,
+      "pages": 1039,
       "page_failures": 0,
-      "version": "741a7ae1a55f",
-      "files": 1146,
-      "bytes": 16817805,
+      "version": "bb6cdc38265d",
+      "files": 1148,
+      "bytes": 16817986,
       "urls": {
         "repo": "https://github.com/deepseek-ai/deepseek-harness.git",
-        "docs": "https://github.com/deepseek-ai/deepseek-harness/tree/741a7ae1a55f760398cf93ae3fd9dbd97cb07e90/docs"
+        "docs": "https://github.com/deepseek-ai/deepseek-harness/tree/bb6cdc38265d7e445b9ae6e18ff025cc918a9b87/docs"
       },
       "stale": false,
       "present": true,
-      "fetched_at": "2026-12-11T23:08:51+08:00",
-      "fetched_at_local": "2026-12-11 23:08:51",
+      "fetched_at": "2026-12-12T22:49:57+08:00",
+      "fetched_at_local": "2026-12-12 22:49:57",
       "key": "dsh"
     }
   },
   "zip": {
     "name": "dev-docs.zip",
-    "bytes": 16899815,
-    "sha256": "37ed46cb1e3ed57c72b45848f543c1f09d2f21c238f1cacbc85479dc51a2d341",
-    "entries": 1580,
-    "raw_bytes": 49753142
+    "bytes": 16896268,
+    "sha256": "caa2d1d1cfc7eee0f94455d84e4826fdb35db4ea78473aeb8c03fd07c99f7509",
+    "entries": 1588,
+    "raw_bytes": 49719613
   },
   "errors": []
 }
