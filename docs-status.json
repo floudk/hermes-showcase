@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-14T14:08:34Z",
-  "generated_at_local": "2026-12-14 22:08:34",
+  "generated_at": "2026-12-15T19:33:45Z",
+  "generated_at_local": "2026-12-16 03:33:45",
   "schedule_local": "每天 08:17（北京时间）",
   "site_url": "https://floudk.github.io/hermes-showcase/",
   "repo": "floudk/hermes-showcase",
-  "run": "https://github.com/floudk/hermes-showcase/actions/runs/49305083458",
+  "run": "https://github.com/floudk/hermes-showcase/actions/runs/49628632569",
   "sources": {
     "claude": {
       "label": "Claude Code",
       "site": "https://code.claude.com/docs",
-      "pages": 228,
+      "pages": 230,
       "page_failures": 0,
       "page_failure_examples": {},
-      "files": 231,
-      "bytes": 23131571,
+      "files": 233,
+      "bytes": 23151069,
       "urls": {
         "index": "https://code.claude.com/docs/llms.txt",
         "full": "https://code.claude.com/docs/llms-full.txt"
       },
       "stale": false,
       "present": true,
-      "fetched_at": "2026-12-14T22:08:24+08:00",
-      "fetched_at_local": "2026-12-14 22:08:24",
+      "fetched_at": "2026-12-16T03:33:32+08:00",
+      "fetched_at_local": "2026-12-16 03:33:32",
       "key": "claude"
     },
     "codex": {
       "label": "OpenAI Codex",
       "site": "https://developers.openai.com/codex",
-      "pages": 204,
+      "pages": 206,
       "page_failures": 0,
       "page_failure_examples": {},
-      "files": 208,
-      "bytes": 9770056,
+      "files": 210,
+      "bytes": 9800938,
       "urls": {
         "index": "https://developers.openai.com/codex/llms.txt",
         "full": "https://developers.openai.com/codex/llms-full.txt",
@@ -39,8 +39,8 @@
       },
       "stale": false,
       "present": true,
-      "fetched_at": "2026-12-14T22:08:26+08:00",
-      "fetched_at_local": "2026-12-14 22:08:26",
+      "fetched_at": "2026-12-16T03:33:36+08:00",
+      "fetched_at_local": "2026-12-16 03:33:36",
       "key": "codex"
     },
     "dsh": {
@@ -57,17 +57,17 @@
       },
       "stale": false,
       "present": true,
-      "fetched_at": "2026-12-14T22:08:31+08:00",
-      "fetched_at_local": "2026-12-14 22:08:31",
+      "fetched_at": "2026-12-16T03:33:42+08:00",
+      "fetched_at_local": "2026-12-16 03:33:42",
       "key": "dsh"
     }
   },
   "zip": {
     "name": "dev-docs.zip",
-    "bytes": 17937854,
-    "sha256": "e45b30710d706dc77a852a9dc3af852be501cab798b0ddce73d7c35abada0c4b",
-    "entries": 1603,
-    "raw_bytes": 50402676
+    "bytes": 17958646,
+    "sha256": "771046436bfefb85c1f06be6e8269fc10bc14ff8f73ce4da5cbf31bd154f192c",
+    "entries": 1607,
+    "raw_bytes": 50453056
   },
   "errors": []
 }
