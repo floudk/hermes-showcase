@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-16T11:45:28Z",
-  "generated_at_local": "2026-12-16 19:45:28",
+  "generated_at": "2026-12-17T05:53:34Z",
+  "generated_at_local": "2026-12-17 13:53:34",
   "schedule_local": "每天 08:17（北京时间）",
   "site_url": "https://floudk.github.io/hermes-showcase/",
   "repo": "floudk/hermes-showcase",
-  "run": "https://github.com/floudk/hermes-showcase/actions/runs/49788924156",
+  "run": "https://github.com/floudk/hermes-showcase/actions/runs/49987297900",
   "sources": {
     "claude": {
       "label": "Claude Code",
@@ -13,15 +13,15 @@
       "page_failures": 0,
       "page_failure_examples": {},
       "files": 233,
-      "bytes": 23224606,
+      "bytes": 23360033,
       "urls": {
         "index": "https://code.claude.com/docs/llms.txt",
         "full": "https://code.claude.com/docs/llms-full.txt"
       },
       "stale": false,
       "present": true,
-      "fetched_at": "2026-12-16T19:45:19+08:00",
-      "fetched_at_local": "2026-12-16 19:45:19",
+      "fetched_at": "2026-12-17T13:53:27+08:00",
+      "fetched_at_local": "2026-12-17 13:53:27",
       "key": "claude"
     },
     "codex": {
@@ -31,7 +31,7 @@
       "page_failures": 0,
       "page_failure_examples": {},
       "files": 210,
-      "bytes": 9812243,
+      "bytes": 9825229,
       "urls": {
         "index": "https://developers.openai.com/codex/llms.txt",
         "full": "https://developers.openai.com/codex/llms-full.txt",
@@ -39,8 +39,8 @@
       },
       "stale": false,
       "present": true,
-      "fetched_at": "2026-12-16T19:45:22+08:00",
-      "fetched_at_local": "2026-12-16 19:45:22",
+      "fetched_at": "2026-12-17T13:53:29+08:00",
+      "fetched_at_local": "2026-12-17 13:53:29",
       "key": "codex"
     },
     "dsh": {
@@ -57,17 +57,17 @@
       },
       "stale": false,
       "present": true,
-      "fetched_at": "2026-12-16T19:45:26+08:00",
-      "fetched_at_local": "2026-12-16 19:45:26",
+      "fetched_at": "2026-12-17T13:53:32+08:00",
+      "fetched_at_local": "2026-12-17 13:53:32",
       "key": "dsh"
     }
   },
   "zip": {
     "name": "dev-docs.zip",
-    "bytes": 18018396,
-    "sha256": "a5dce54a0f2831137e4d5ed1294c0233e7346dd59a7541cf0fab6291c515df68",
+    "bytes": 18060428,
+    "sha256": "f91482329d41790b3c34e74d45f6dce9f4bcdd123099b9bfa940b43d12c546aa",
     "entries": 1619,
-    "raw_bytes": 50616793
+    "raw_bytes": 50765206
   },
   "errors": []
 }
