@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-23T06:02:05Z",
-  "generated_at_local": "2026-12-23 14:02:05",
+  "generated_at": "2026-12-24T06:07:20Z",
+  "generated_at_local": "2026-12-24 14:07:20",
   "schedule_local": "每天 08:17（北京时间）",
   "site_url": "https://floudk.github.io/hermes-showcase/",
   "repo": "floudk/hermes-showcase",
-  "run": "https://github.com/floudk/hermes-showcase/actions/runs/51261699103",
+  "run": "https://github.com/floudk/hermes-showcase/actions/runs/51523523276",
   "sources": {
     "claude": {
       "label": "Claude Code",
@@ -15,15 +15,15 @@
         "en/champion-kit.md": "https://code.claude.com/docs/en/champion-kit.md: got HTML instead of markdown"
       },
       "files": 240,
-      "bytes": 24256977,
+      "bytes": 24261014,
       "urls": {
         "index": "https://code.claude.com/docs/llms.txt",
         "full": "https://code.claude.com/docs/llms-full.txt"
       },
       "stale": false,
       "present": true,
-      "fetched_at": "2026-12-23T14:01:58+08:00",
-      "fetched_at_local": "2026-12-23 14:01:58",
+      "fetched_at": "2026-12-24T14:07:09+08:00",
+      "fetched_at_local": "2026-12-24 14:07:09",
       "key": "claude"
     },
     "codex": {
@@ -41,35 +41,35 @@
       },
       "stale": false,
       "present": true,
-      "fetched_at": "2026-12-23T14:02:00+08:00",
-      "fetched_at_local": "2026-12-23 14:02:00",
+      "fetched_at": "2026-12-24T14:07:11+08:00",
+      "fetched_at_local": "2026-12-24 14:07:11",
       "key": "codex"
     },
     "dsh": {
       "label": "DeepSeek Harness (DSH)",
       "site": "https://github.com/deepseek-ai/deepseek-harness",
-      "pages": 1067,
+      "pages": 1123,
       "page_failures": 0,
-      "version": "9e7a0955611d",
-      "files": 1183,
-      "bytes": 17567259,
+      "version": "e018ed8b99ec",
+      "files": 1243,
+      "bytes": 17907258,
       "urls": {
         "repo": "https://github.com/deepseek-ai/deepseek-harness.git",
-        "docs": "https://github.com/deepseek-ai/deepseek-harness/tree/9e7a0955611d0ce6ad198b8b750cbb90ee1d120b/docs"
+        "docs": "https://github.com/deepseek-ai/deepseek-harness/tree/e018ed8b99eca2bef24dcd5299146e4e9ab002c4/docs"
       },
       "stale": false,
       "present": true,
-      "fetched_at": "2026-12-23T14:02:03+08:00",
-      "fetched_at_local": "2026-12-23 14:02:03",
+      "fetched_at": "2026-12-24T14:07:18+08:00",
+      "fetched_at_local": "2026-12-24 14:07:18",
       "key": "dsh"
     }
   },
   "zip": {
     "name": "dev-docs.zip",
-    "bytes": 18329087,
-    "sha256": "686d0c577038d08bb8456baa5cc8762c087542751a264eb1efcda08fba9f74fa",
-    "entries": 1636,
-    "raw_bytes": 51532390
+    "bytes": 18459511,
+    "sha256": "3656bdef954f9ffef0fda9cf2240d48310f16c8d02066dc0eb220e72c68a0225",
+    "entries": 1696,
+    "raw_bytes": 51876426
   },
   "errors": []
 }
