@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-25T06:02:03Z",
-  "generated_at_local": "2026-12-25 14:02:03",
+  "generated_at": "2026-12-26T05:54:42Z",
+  "generated_at_local": "2026-12-26 13:54:42",
   "schedule_local": "每天 08:17（北京时间）",
   "site_url": "https://floudk.github.io/hermes-showcase/",
   "repo": "floudk/hermes-showcase",
-  "run": "https://github.com/floudk/hermes-showcase/actions/runs/51736187053",
+  "run": "https://github.com/floudk/hermes-showcase/actions/runs/51905684464",
   "sources": {
     "claude": {
       "label": "Claude Code",
@@ -15,15 +15,15 @@
         "en/champion-kit.md": "https://code.claude.com/docs/en/champion-kit.md: got HTML instead of markdown"
       },
       "files": 240,
-      "bytes": 24262680,
+      "bytes": 24275510,
       "urls": {
         "index": "https://code.claude.com/docs/llms.txt",
         "full": "https://code.claude.com/docs/llms-full.txt"
       },
       "stale": false,
       "present": true,
-      "fetched_at": "2026-12-25T14:01:45+08:00",
-      "fetched_at_local": "2026-12-25 14:01:45",
+      "fetched_at": "2026-12-26T13:54:31+08:00",
+      "fetched_at_local": "2026-12-26 13:54:31",
       "key": "claude"
     },
     "codex": {
@@ -41,8 +41,8 @@
       },
       "stale": false,
       "present": true,
-      "fetched_at": "2026-12-25T14:01:49+08:00",
-      "fetched_at_local": "2026-12-25 14:01:49",
+      "fetched_at": "2026-12-26T13:54:33+08:00",
+      "fetched_at_local": "2026-12-26 13:54:33",
       "key": "codex"
     },
     "dsh": {
@@ -59,17 +59,17 @@
       },
       "stale": false,
       "present": true,
-      "fetched_at": "2026-12-25T14:01:59+08:00",
-      "fetched_at_local": "2026-12-25 14:01:59",
+      "fetched_at": "2026-12-26T13:54:40+08:00",
+      "fetched_at_local": "2026-12-26 13:54:40",
       "key": "dsh"
     }
   },
   "zip": {
     "name": "dev-docs.zip",
-    "bytes": 18460066,
-    "sha256": "b79b4bb57146d9f790e03f08356ac876cec2316d04df09bbb75ec99deebd5f99",
+    "bytes": 18463692,
+    "sha256": "8f06c516825108d061002e64044dcaa04c90b055a1cfcc31939ed5ac8fa68bba",
     "entries": 1696,
-    "raw_bytes": 51878092
+    "raw_bytes": 51890922
   },
   "errors": []
 }
