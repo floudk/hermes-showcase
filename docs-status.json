@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-26T05:54:42Z",
-  "generated_at_local": "2026-12-26 13:54:42",
+  "generated_at": "2026-12-27T05:47:33Z",
+  "generated_at_local": "2026-12-27 13:47:33",
   "schedule_local": "每天 08:17（北京时间）",
   "site_url": "https://floudk.github.io/hermes-showcase/",
   "repo": "floudk/hermes-showcase",
-  "run": "https://github.com/floudk/hermes-showcase/actions/runs/51905684464",
+  "run": "https://github.com/floudk/hermes-showcase/actions/runs/52064740756",
   "sources": {
     "claude": {
       "label": "Claude Code",
@@ -22,8 +22,8 @@
       },
       "stale": false,
       "present": true,
-      "fetched_at": "2026-12-26T13:54:31+08:00",
-      "fetched_at_local": "2026-12-26 13:54:31",
+      "fetched_at": "2026-12-27T13:47:21+08:00",
+      "fetched_at_local": "2026-12-27 13:47:21",
       "key": "claude"
     },
     "codex": {
@@ -41,35 +41,35 @@
       },
       "stale": false,
       "present": true,
-      "fetched_at": "2026-12-26T13:54:33+08:00",
-      "fetched_at_local": "2026-12-26 13:54:33",
+      "fetched_at": "2026-12-27T13:47:24+08:00",
+      "fetched_at_local": "2026-12-27 13:47:24",
       "key": "codex"
     },
     "dsh": {
       "label": "DeepSeek Harness (DSH)",
       "site": "https://github.com/deepseek-ai/deepseek-harness",
-      "pages": 1123,
+      "pages": 1161,
       "page_failures": 0,
-      "version": "e018ed8b99ec",
-      "files": 1243,
-      "bytes": 17907258,
+      "version": "a27af8b2726e",
+      "files": 1282,
+      "bytes": 18154904,
       "urls": {
         "repo": "https://github.com/deepseek-ai/deepseek-harness.git",
-        "docs": "https://github.com/deepseek-ai/deepseek-harness/tree/e018ed8b99eca2bef24dcd5299146e4e9ab002c4/docs"
+        "docs": "https://github.com/deepseek-ai/deepseek-harness/tree/a27af8b2726eccfcbdbffc1c79b5100248bb81bc/docs"
       },
       "stale": false,
       "present": true,
-      "fetched_at": "2026-12-26T13:54:40+08:00",
-      "fetched_at_local": "2026-12-26 13:54:40",
+      "fetched_at": "2026-12-27T13:47:30+08:00",
+      "fetched_at_local": "2026-12-27 13:47:30",
       "key": "dsh"
     }
   },
   "zip": {
     "name": "dev-docs.zip",
-    "bytes": 18463692,
-    "sha256": "8f06c516825108d061002e64044dcaa04c90b055a1cfcc31939ed5ac8fa68bba",
-    "entries": 1696,
-    "raw_bytes": 51890922
+    "bytes": 18547790,
+    "sha256": "fff302a32512e741127fa056a97b5b9748983ce80b5e5724342560122261e31d",
+    "entries": 1735,
+    "raw_bytes": 52138568
   },
   "errors": []
 }
